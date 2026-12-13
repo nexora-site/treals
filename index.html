@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТРЕАЛС — Производство изделий из дерева</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ТРЕАЛС<span>.</span></div>
+
+       
+<nav id="navigation">
+    <a href="#home">Главная</a>
+    <a href="#about">О компании</a>
+    <a href="#services">Услуги</a>
+    <a href="#portfolio">Наши работы</a>
+    <a href="#contacts">Контакты</a>
+</nav>
+
+
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">МЕБЕЛЬНОЕ ПРОИЗВОДСТВО С 1993 ГОДА</p>
+
+            <h1>Искусство<br>работы с деревом</h1>
+
+            <p class="description">
+                Создаём мебель, интерьеры и уникальные
+                изделия из дерева по индивидуальным проектам.
+            </p>
+
+            <a href="#contacts" class="hero-button">
+                Обсудить проект
+            </a>
+        </div>
+    </section>
+
+    
+
+<section id="about">
+    <div class="about-content">
+
+        <div class="about-text reveal">
+            <p class="subtitle">НАША ИСТОРИЯ</p>
+
+            <h2>Более 30 лет мастерства</h2>
+
+            <p>
+                ТРЕАЛС — производство изделий из дерева,
+                основанное в 1993 году в Барнауле.
+            </p>
+
+            <p>
+                Мы создаём индивидуальную мебель,
+                лестницы, перила, иконостасы и сложные
+                интерьерные решения.
+            </p>
+
+            <p>
+                Каждый проект — это внимание к деталям,
+                качеству материалов и пожеланиям заказчика.
+            </p>
+        </div>
+
+        <div class="about-number reveal">
+            <span>1993</span>
+            <p>Год основания компании</p>
+            <div class="about-line"></div>
+            <p>Более трёх десятилетий работы с деревом</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+   
+
+<section id="services">
+
+    <p class="subtitle reveal">ЧТО МЫ СОЗДАЁМ</p>
+
+    <h2 class="reveal">Наши направления</h2>
+
+    <p class="services-description reveal">
+        От отдельных предметов мебели до комплексных
+        интерьерных решений.
+    </p>
+
+    <div class="services-grid">
+
+        <div class="service-card reveal">
+            <span>01</span>
+            <h3>Кухни</h3>
+            <p>Индивидуальные кухни из дерева по вашим проектам.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <span>02</span>
+            <h3>Шкафы и гардеробные</h3>
+            <p>Функциональные решения для любого интерьера.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <span>03</span>
+            <h3>Лестницы и перила</h3>
+            <p>Изготовление лестниц и деревянных ограждений.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <span>04</span>
+            <h3>Иконостасы</h3>
+            <p>Изготовление сложных изделий из дерева.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <span>05</span>
+            <h3>Мебель</h3>
+            <p>Столы, стулья, кровати и другая мебель.</p>
+        </div>
+
+        <div class="service-card reveal">
+            <span>06</span>
+            <h3>Базы отдыха</h3>
+            <p>Комплексные проекты для загородных объектов.</p>
+        </div>
+
+    </div>
+</section>
+
+
+   
+
+
+<section id="portfolio">
+    <h2 class="reveal">Наши работы</h2>
+
+    <p class="portfolio-description reveal">
+        Проекты, в которых сочетаются мастерство,
+        качество и внимание к каждой детали.
+    </p>
+
+    <div class="portfolio-grid">
+
+        <!-- ЛЕСТНИЦЫ -->
+        <div class="portfolio-card reveal">
+            <div class="portfolio-gallery">
+                <button class="gallery-arrow prev"
+                    onclick="changePhoto(this, -1)">‹</button>
+
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+                     class="gallery-photo active"
+                     alt="Лестница"
+                     onclick="openPhoto(this)">
+
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+                     class="gallery-photo"
+                     alt="Лестница и интерьер"
+                     onclick="openPhoto(this)">
+
+                <button class="gallery-arrow next"
+                    onclick="changePhoto(this, 1)">›</button>
+            </div>
+
+            <h3>Лестницы и перила</h3>
+            <p>Индивидуальное изготовление из дерева.</p>
+        </div>
+
+        <!-- КУХНИ -->
+        <div class="portfolio-card reveal">
+            <div class="portfolio-gallery">
+                <button class="gallery-arrow prev"
+                    onclick="changePhoto(this, -1)">‹</button>
+
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+                     class="gallery-photo active"
+                     alt="Кухня"
+                     onclick="openPhoto(this)">
+
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+                     class="gallery-photo"
+                     alt="Кухня и интерьер"
+                     onclick="openPhoto(this)">
+
+                <button class="gallery-arrow next"
+                    onclick="changePhoto(this, 1)">›</button>
+            </div>
+
+            <h3>Кухни</h3>
+            <p>Мебель по индивидуальным проектам.</p>
+        </div>
+
+        <!-- МЕБЕЛЬ -->
+        <div class="portfolio-card reveal">
+            <div class="portfolio-gallery">
+                <button class="gallery-arrow prev"
+                    onclick="changePhoto(this, -1)">‹</button>
+
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace"
+                     class="gallery-photo active"
+                     alt="Мебель"
+                     onclick="openPhoto(this)">
+
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+                     class="gallery-photo"
+                     alt="Мебель в интерьере"
+                     onclick="openPhoto(this)">
+
+                <button class="gallery-arrow next"
+                    onclick="changePhoto(this, 1)">›</button>
+            </div>
+
+            <h3>Мебель</h3>
+            <p>Столы, кровати и другие изделия.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+   
+
+<section id="contacts">
+
+    <div class="contact-content reveal">
+
+        <p class="subtitle">МЫ НА СВЯЗИ</p>
+
+        <h2>Обсудим ваш проект?</h2>
+
+        <p class="contact-description">
+            Расскажите, какую мебель или изделие вы хотите создать.
+            Мы обсудим детали и найдём лучшее решение.
+        </p>
+
+        <div class="contact-info">
+            <p><strong>Компания:</strong> ТРЕАЛС</p>
+            <p><strong>Город:</strong> Барнаул</p>
+            <p><strong>Опыт:</strong> С 1993 года</p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Ваше имя"
+                   required>
+
+            <input type="tel"
+                   name="phone"
+                   placeholder="Ваш телефон"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Расскажите о вашем проекте"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="hero-button">
+                Отправить заявку
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+    <footer>
+        © 2026 ТРЕАЛС. Все права защищены.
+    </footer>
+
+    <script src="script.js"></script>
+
+
+<!-- ОКНО ПРОСМОТРА ФОТОГРАФИЙ -->
+<div id="photo-modal" class="photo-modal"
+     onclick="if(event.target === this) closePhoto()">
+
+    <button class="modal-close" onclick="closePhoto()">×</button>
+
+    <button class="modal-arrow left"
+            onclick="changeModalPhoto(-1)">‹</button>
+
+    <img id="modal-image" src="" alt="Увеличенная фотография">
+
+    <button class="modal-arrow right"
+            onclick="changeModalPhoto(1)">›</button>
+
+    <div id="photo-counter"></div>
+
+</div>
+</body>
+</html>
+
+
